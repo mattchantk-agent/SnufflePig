@@ -1,0 +1,25 @@
+{
+ "pr": 2,
+ "head": "ca637b245c3a672dbe6726d93865b8baa14cf9e9",
+ "results": [
+  {
+   "feature": "Pear example",
+   "kind": "feature",
+   "required": false,
+   "ok": true,
+   "retried": false,
+   "attempts": 1,
+   "seconds": 0.2,
+   "evidence_dir": "pear-example",
+   "tail": [
+    "examples/runs/2027-01-01T15-06-46.626Z-DRcvwL/report.html",
+    "{\"id\":\"pear-001\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.8],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"]],\"status\":\"pass\",\"questions\":0}",
+    "{\"id\":\"pear-002\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.7],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"],[4520,\"hug\"],[6000,\"rest\"]],\"status\":\"pass\",\"questions\":1}"
+   ],
+   "command": "sh test/pear-proof.sh",
+   "journey": "claim",
+   "capture": "ea19b0407245e449949b4dca199cf58031be34656ee49e8a6bce741345005db9",
+   "flaky": false
+  }
+ ]
+}

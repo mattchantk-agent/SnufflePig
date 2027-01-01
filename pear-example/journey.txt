@@ -1,0 +1,3 @@
+claim=The public walkthrough reveals a second hug during one squeeze.
+action=Run node snuffle.mjs run pear --json, then brief and inspect with --json on the same runFolder. Check both case links in report.html.
+observed=Pressure first differed at 4500 ms. Only pear-002 requested another hug at 4520 ms. Both duration checks passed.
