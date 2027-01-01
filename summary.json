@@ -1,0 +1,31 @@
+{
+ "pr": 4,
+ "head": "33306c09415b2b8d4fc8f51c5c21a6a77ade0a7e",
+ "results": [
+  {
+   "feature": "Pear example",
+   "kind": "feature",
+   "required": false,
+   "ok": true,
+   "retried": false,
+   "attempts": 1,
+   "seconds": 5.2,
+   "evidence_dir": "pear-example",
+   "tail": [
+    "examples/runs/2027-01-01T22-20-36.224Z-YqTrwb/report.html",
+    "{\"id\":\"pear-001\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.8],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"]],\"status\":\"pass\",\"questions\":0}",
+    "{\"id\":\"pear-002\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.7],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"],[4520,\"hug\"],[6000,\"rest\"]],\"status\":\"pass\",\"questions\":1}",
+    "2027-01-01T22-20-37.180Z-YTzsZO saved [{\"id\":\"pear-001\",\"firstHugMs\":4000,\"hugs\":1,\"questions\":0},{\"id\":\"pear-002\",\"firstHugMs\":4000,\"hugs\":2,\"questions\":1}]",
+    "/run/2027-01-01T22-20-37.180Z-YTzsZO/report#case-0 \u2192 pear-001, no question. /run/2027-01-01T22-20-37.180Z-YTzsZO/report#case-1 \u2192 pear-002, open question.",
+    "2030-01-01T10-10-10.700Z-example \u2192 only Pressure dip to 0.7 kPa appeared.",
+    "2027-01-01T22-20-38.279Z-mu1awV saved [{\"id\":\"pear-002\",\"firstHugMs\":4000,\"hugs\":2,\"questions\":1}]",
+    "Stale review refused. Start disabled until consent. Synthetic executor saw [[\"second\"]] once. No paid provider.",
+    "Skipped first (passed), paused (disabled) and removed (absent). Selected, reviewed and executed once after new consent: [\"second\",\"last\"]"
+   ],
+   "command": "sh test/pear-proof.sh",
+   "journey": "claim",
+   "capture": "5f424ffe35cc1d627021a9c6b544349ec9bea82622280b268a9345029ebc4921",
+   "flaky": false
+  }
+ ]
+}
