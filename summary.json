@@ -1,0 +1,37 @@
+{
+ "pr": 5,
+ "head": "ac2086da3d1e24dc2baa45d87fb478b0296b4120",
+ "results": [
+  {
+   "feature": "Pear example",
+   "kind": "feature",
+   "required": false,
+   "ok": true,
+   "retried": false,
+   "attempts": 1,
+   "seconds": 10.4,
+   "evidence_dir": "pear-example",
+   "tail": [
+    "examples/runs/2027-01-02T02-26-45.989Z-rgxtRl/report.html",
+    "{\"id\":\"pear-001\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.8],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"]],\"status\":\"pass\",\"questions\":0}",
+    "{\"id\":\"pear-002\",\"contact\":[[0,true],[6000,false]],\"readings\":[[0,3],[4500,0.7],[4520,3],[6000,0]],\"commands\":[[0,\"hug\"],[4000,\"rest\"],[4520,\"hug\"],[6000,\"rest\"]],\"status\":\"pass\",\"questions\":1}",
+    "2027-01-02T02-26-46.671Z-nKT4eB saved [{\"id\":\"pear-001\",\"firstHugMs\":4000,\"hugs\":1,\"questions\":0},{\"id\":\"pear-002\",\"firstHugMs\":4000,\"hugs\":2,\"questions\":1}]",
+    "/run/2027-01-02T02-26-46.671Z-nKT4eB/report#case-0 \u2192 pear-001, no question. /run/2027-01-02T02-26-46.671Z-nKT4eB/report#case-1 \u2192 pear-002, open question.",
+    "2030-01-01T10-10-10.700Z-example \u2192 only Pressure dip to 0.7 kPa appeared.",
+    "2027-01-02T02-26-47.033Z-WCN2bk saved [{\"id\":\"pear-002\",\"firstHugMs\":4000,\"hugs\":2,\"questions\":1}]",
+    "Stale review refused. Start disabled until consent. Synthetic executor saw [[\"second\"]] once. No paid provider.",
+    "Skipped first (passed), paused (disabled) and removed (absent). Selected, reviewed and executed once after new consent: [\"second\",\"last\"]",
+    "New run showed Running 2 of 2 \u00b7 Second example \u00b7 1 queued. Runs showed Last example waiting.",
+    "The stale confirmation showed an alert. The active cancellation cleared it without a reload.",
+    "Running 2 of 2 \u00b7 Second example. Queued #1 \u00b7 Last example. Only the first batch launched. Both showed Cancelled. No paid provider.",
+    "The unavailable warning appeared and cleared. Opened the first saved report. Delayed run linked to its own result.",
+    "Started at 1798856811059. Completed one case, cancelled the next. Saved /run/2027-01-02T02-26-51.060Z-kHyiKa/report#case-0. Automatically ran 2027-01-02T02-26-52.531Z-Ux2W0z with timed-003.",
+    "Saved 3 of 12. No remaining work."
+   ],
+   "command": "sh test/pear-proof.sh",
+   "journey": "claim",
+   "capture": "12554c7b825fd80b235b69ade96d0b88e75e809afcb7b5f69a53415bc925f2f9",
+   "flaky": false
+  }
+ ]
+}
